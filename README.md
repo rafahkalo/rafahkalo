@@ -1,27 +1,22 @@
-# Hi, I'm Rafah
+# Hi, I'm Rafah Kalo
 
-**Software Developer** focused on building practical business applications and mobile experiences.
+**Customer Success Engineer and Full-Stack Developer** who connects engineering with customer outcomes. I build and support production SaaS systems, and I work directly with customers on onboarding, integrations, and adoption.
 
-I work across **PHP/Laravel**, **Python/Odoo**, and **Flutter/Dart**, with a focus on API-driven systems, workflow automation, integrations, and maintainable application structure.
+At **Chatberry**, a WhatsApp Business SaaS platform, I engaged with **650+ customers**, delivered **100–200 tailored demos**, and led technical onboarding and integration activation across e-commerce, ERP, and payment systems. When customers hit production issues, I investigate through logs, API payloads, and database analysis.
 
-## Featured projects
+## What I work with
+- **Backend:** PHP, Laravel, Symfony, REST APIs, webhooks, MySQL, PostgreSQL, Redis
+- **Frontend:** Vue.js 3, Inertia.js, JavaScript, Tailwind CSS
+- **Integrations:** WhatsApp Cloud API, Meta Graph API, Odoo 18 (POS, Sales, CRM), Shopify, Salla, Zid, WooCommerce, Stripe, Tap, Moyasar, UPayments
+- **Customer work:** onboarding, training, adoption reviews, HubSpot CRM, technical documentation and playbooks
+- **Tools:** Docker, Linux, Git/GitHub, n8n, Flutter
 
-- **[Chatberry – Odoo WhatsApp Invoice Notification Module](https://github.com/rafahkalo/Odoo_Custom_Module)** — an Odoo 18 module that automates delivery of invoice and receipt PDFs through WhatsApp across POS, sales orders, and website orders. Includes Cloudinary hosting, Docker deployment, asynchronous processing, logging, and integration-oriented architecture.
-- **[Graduation](https://github.com/rafahkalo/graduation)** — a Laravel-based property and reservation platform with authentication, properties and units, reservations, offers, reviews, financial transactions, payment integration, services, repositories, policies, and API routes.
-- **[Notes App](https://github.com/rafahkalo/notes_app)** — a Flutter mobile application demonstrating a focused notes workflow with custom UI components and edit interactions.
-- **[Management School System](https://github.com/rafahkalo/Management-School-System)** — a system exposing APIs for an Android application and routes for a web application.
-
-## Technical focus
-
-- **Backend:** PHP, Laravel, REST APIs, authentication, service/repository architecture
-- **ERP & integrations:** Python, Odoo 18, WhatsApp Business API, Cloudinary, payment workflows
-- **Mobile:** Flutter, Dart, Android application development
-- **Engineering practices:** Docker, PostgreSQL, database-backed workflows, validation, policies, logging, and testing foundations
-
-## Currently building
-
-A portfolio of production-minded applications that connect business workflows with clear, maintainable user experiences.
+## Featured work
+- **Chatberry – Odoo WhatsApp Module**: Odoo 18 module automating WhatsApp notifications for POS receipts, sales invoices, and CRM stage changes, with template mapping, logging, and retry controls.
+- **School Management System**: Laravel system adopted by three schools in Damascus.
+- **Property & Reservation Platform**: Laravel APIs with payments, offers, reviews, and financial transactions.
 
 ## Contact
-
-The best way to review my work is through the repositories above. Please open an issue or discussion on a project for technical questions.
+- Email: rafah5743@gmail.com
+- LinkedIn: linkedin.com/in/rafah-kalo-724265261
+- Based in Damascus, Syria (UTC+3) — open to remote work and relocation
